@@ -1,0 +1,1 @@
+{"conclusion":"failure","title":"JVB log: Too many lines in file jvb.log.txt (81036 lines, threshold 81000) · 707 tests · 684 passed · 0 failed · 0 errors · 23 skipped","repo":"jitsi/jitsi-meet","pr":18847,"build":"gha-50179266153","sha":"a83d197c0af705a1a49f378e70eec9d90828998c","published_at":"2026-12-17T23:31:32.011Z"}
