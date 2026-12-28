@@ -1,0 +1,1 @@
+{"conclusion":"failure","title":"Jicofo log: Too many lines in file jicofo.log.txt (8083 lines, threshold 8000) · 674 tests · 641 passed · 0 failed · 0 errors · 33 skipped","repo":"jitsi/jitsi-meet","pr":18456,"build":"gha-46436323934","sha":"264ecc26fa1a0b6836d942c3d5824f8fc5a488a0","published_at":"2026-11-30T14:28:21.302Z"}
